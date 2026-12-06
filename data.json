@@ -9186,5 +9186,171 @@
   "title": "From Market Caution to Conviction",
   "date": "30 November 2026",
   "area": "Sales & Trading"
+ },
+ {
+  "id": "1796560958521-0-4gvr9",
+  "url": "https://www.youtube.com/watch?v=Rfg3Gflgo90",
+  "blocks": [
+   {
+    "q": null,
+    "a": [
+     "Q1. Maybe talk about our estimates where they've gone now and how you're thinking about this whole question around really Texas is kind of the ground zero for this conversation but it kind of happened in Ohio and other places as well?"
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Morgan Stanley raised its 2028 US data center power shortfall estimate from 30 gigawatts into the mid 30s following gubernatorial election outcomes in Texas and Ohio."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "New governors in those states will require data center developers to go through additional approval processes, delaying projects rather than canceling them."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "People, power, and politics remain the core bottlenecks limiting US data center construction."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Deployment rebounds sharply in 2029, acting as a relief valve that elongates the data center growth cycle."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Q2. Do you think we can kind of cobble together enough power in other ways where maybe your shortfall is too conservative?"
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Current alternative power offsets are insufficient to close the near term US shortfall, though heavy capital and innovation could narrow it over time."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Off grid generation is attractive in the US, but permitting, labor, and local bans such as Virginia outlawing on site gas generation constrain near term capacity."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "International markets offer mixed capacity, with opportunities in Malaysia, India, Thailand, Japan, and China offset by a data center moratorium in Norway and grid delays in Australia and the United Kingdom."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Grid optimization will not solve the shortage because utilities manage capacity for worst case peak events like a six day winter storm rather than the 50% average grid utilization rate."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Q3. If the AI companies approach this with more community oriented solutions in terms of giving back, building a school, building a football stadium in West Texas, paying teachers more, whatever it is, there's a better way to do this and that should get a lot of these things through, is that your sense or is there something more against the data centers?"
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Community oriented development models can win political support in some states, making the post election slowdown a temporary pause rather than a cancellation."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Morgan Stanley issued a buy the drop note based on this view that data center growth is pausing rather than stopping."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Developers in Louisiana are securing local support by bankrolling new hospitals alongside pay raises for teachers, police, and fire services."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Combined data center and industrial investment in Louisiana rivals the economic activity of large nations, strengthening the state's fundamental economic health."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Q4. How is everything still so tight in semis from a supply demand standpoint when power is getting worse and are we setting ourselves up for an over supply situation where there's just no place to put all these chips that we're building?"
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Semiconductor supply is tightening further into 2027 because severe component shortages, particularly memory cited by hyperscaler CEOs, outweigh near term land and power shell constraints."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Ubiquitous compute demand absorbs displaced supply quickly, since five buyers typically step in whenever three buyers lose a site in places like Texas or Ohio."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Hyperscalers still expect to find workarounds for 2028 power bottlenecks through international sites or softer economic backdrops that make local governments more eager for data center jobs."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Memory stocks remain a bullish long opportunity despite weak PC and smartphone demand because data center fulfillment sits near 50%, leaving shares rangebound after a 60% to 70% drop at roughly three times earnings."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Semiconductor equities are currently valued as if growth rolls over in 2028, which looks overly bearish given strong multi year visibility."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Q5. You think that's too bearish, when does the market appreciate that, will we get some sort of 2028 visibility in the middle of next year like we did this year, do we need a new AI use case to make people think about an incremental tightening in the supply chain, is there more clarity on AI financing, one of the above, all the above, how do you think about that, and when you've looked at past cycles, how does that play out?"
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Proving 2028 durability will likely be a gradual grind over the next 12 months as 12 month lead times roll forward quarter by quarter."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Upcoming initial public offerings of companies where AI compute is a direct cost of sales will provide critical visibility into the real economics of AI usage."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Wall Street conviction lags Silicon Valley optimism because roughly 60% of bullish investors are easily swayed by bear pitches, though the right economic backdrop could restore conviction quickly."
+    ]
+   },
+   {
+    "q": null,
+    "a": [
+     "Guiding out to 2030 is counterproductive in a duration trade because guiding to a 75% four year compound annual growth rate raises expectations and still requires quarterly validation."
+    ]
+   }
+  ],
+  "added": "2026-12-06T12:42:38.521Z",
+  "title": "Can AI Chip Demand Outrun the Power Crunch?",
+  "date": "16 November 2026",
+  "area": "Equity Research"
  }
 ]
